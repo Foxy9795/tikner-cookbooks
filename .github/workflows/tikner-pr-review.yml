@@ -4,14 +4,14 @@ on:
   pull_request:
     types: [opened, ready_for_review, synchronize]
     paths:
-      - '**/*.ipynb'
-      - '**/*.py'
-      - '.github/workflows/**'
-      - 'pyproject.toml'
-      - 'uv.lock'
+      - "**/*.ipynb"
+      - "**/*.py"
+      - ".github/workflows/**"
+      - "pyproject.toml"
+      - "uv.lock"
   workflow_dispatch:
     inputs:
       pr_number:
-        description: 'PR number to review'
+        description: "PR number to review"
         required: true
         type: number
